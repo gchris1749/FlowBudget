@@ -1,0 +1,6 @@
+{
+  "name": "FlowBudget",
+  "description": "A mobile-friendly budgeting app for freelancers and gig workers with irregular income, featuring a Safe-to-Spend dashboard and automatic tax estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
